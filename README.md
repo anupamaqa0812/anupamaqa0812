@@ -1,8 +1,6 @@
-# Hi, I'm Anupama Singh 👋
+                                           # Hi, I'm Anupama Singh 👋
 
-## Senior QA Engineer
-
-I am a **Senior QA Engineer with 9 years of experience** across telecom and education domains, with strong hands-on experience in **manual testing, automation testing, API testing, database validation, SIT/UAT support, defect management, and Agile/Scrum delivery**.
+                                            ## Senior QA Engineer
 ---
 
 ## 👋 About Me
@@ -12,10 +10,8 @@ I am a **Senior QA Engineer with 9 years of experience** across telecom and educ
 - 🌱 I’m currently learning **Advanced Design Patterns, Playwright, Karate API Automation, and Cypress** to strengthen my modern automation testing skills.
 
 - 👯 I’m looking to collaborate on **UI automation, API automation, QA framework development, and real-world testing projects**.
-
-- 🤔 I’m looking for help with **open-source QA projects, Playwright/Cypress best practices, and advanced automation framework design**.
-
-- 💬 Ask me about **Manual Testing, Selenium Automation, Java, TestNG, Maven, API Testing, Postman, REST Assured, SQL Validation, Jenkins, JIRA, Agile/Scrum, SIT, UAT, Regression Testing, and Telecom QA**.
+- 
+- 💬 Ask me about **Manual Testing, Selenium Automation, Java, TestNG, Maven, API Testing, Postman, REST Assured, SQL Validation, Jenkins, JIRA, Agile/Scrum, SIT, UAT, Regression Testing and Telecom QA**.
 
 - 📫 How to reach me: **anupama.academic@gmail.com**
 
@@ -34,4 +30,5 @@ I am a **Senior QA Engineer with 9 years of experience** across telecom and educ
 
 ## ⭐ Thanks for visiting my GitHub profile!
 
-Feel free to explore my repositories, review my automation projects, and connect with me for QA Automation, Manual Testing, API Testing, and Software Quality Engineering opportunities.
+Feel free to explore my repositories. They are still under development, but the work completed so far reflects my QA Automation, Manual Testing, API Testing, and Software Quality Engineering practice.
+More projects and updates are coming in the next few weeks!
